@@ -5,7 +5,7 @@ Liberty's Villagers is a mod that improves the logic and allows the mayor (you) 
 ## Features:
 
 ### General
-* Adjust the range which villagers will find Points Of Interest (useful for vertical or large cities)
+* Adjust the range which Villagers will find Points Of Interest (useful for vertical or large cities)
 * Adjust how long a Villager will travel to Points of Interest
 * Optional - Heal Villagers when they wake up (like Bedrock)
 * Optional - Prioritize Villagers avoiding cactus and water 
@@ -45,3 +45,5 @@ Liberty's Villagers is a mod that improves the logic and allows the mayor (you) 
 ![Professions #2](https://user-images.githubusercontent.com/56774556/198503653-5f3a2bf0-402e-42f0-8049-5e06e1c7386b.png)
 ![Golems #1](https://user-images.githubusercontent.com/56774556/198503651-e23bef7b-dbce-4af1-9828-c97ccb84b722.png)
 ![Debug #1](https://user-images.githubusercontent.com/56774556/198503649-06e800f5-96e2-4f5b-bc1c-20fa31b1e06d.png)
+![Villager Info Overlay](https://user-images.githubusercontent.com/56774556/198504095-c56833cb-04b9-4b89-9ce0-307180dce9ea.png)
+![Villager Stats](https://user-images.githubusercontent.com/56774556/198504197-c6777c46-0ab1-4518-ab22-137ea50978ca.png)
