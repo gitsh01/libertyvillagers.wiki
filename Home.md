@@ -1,6 +1,6 @@
 Are you the mayor of a village? Are you tired of your villagers failing to find their beds at nightfall, or forgetting their workstations in the morning? Have you seen one too many villager die from jumping off stairs and injuring themselves over and over? Well, Liberty's Villagers is here to help!
 
-Liberty's Villagers is a mod that improves the logic and allows the mayor (you) to modify villager behavior to provide a better experience for your villagers!
+Liberty's Villagers is a fabric mod that improves the logic and allows the mayor (you) to modify villager behavior to provide a better experience for your villagers!
 
 ## Features:
 
