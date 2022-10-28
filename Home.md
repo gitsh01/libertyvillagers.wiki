@@ -36,3 +36,12 @@ Liberty's Villagers is a mod that improves the logic and allows the mayor (you) 
 * Villagerinfo command which tells you a summary of a Villager standing before you - where there bed is, where their workstation is, where their meeting place is, and what they are holding in their inventory. If looking at a Point of Interest (such as a workplace, bed, or bell), it will tell you whether that POI is claimed by a Villager.
 * VillagerSetPOI command which lets you toggle whether a block (such as a bed, workplace, or bell) is a valid Point Of Interest or not, so you can disable decorative blocks from being considered a workplace, and reserve your own bed to sleep in at night.
 * Villager Info overlay - for single player and integrated servers, you can see the data from Villagerinfo update as you look around, useful for quick debugging during the Villager's meeting times.
+
+## Screenshots
+![Villagers General #1](https://user-images.githubusercontent.com/56774556/198503647-5926ddcb-6380-4df0-b01c-8d0d6e33c69f.png)
+![Villagers General #2](https://user-images.githubusercontent.com/56774556/198503643-b9a43345-1030-4cd0-bafd-3c4559b9f63c.png)
+![Villagers General #3](https://user-images.githubusercontent.com/56774556/198503639-55e24002-4a6f-47b1-97fb-ccd21842f3db.png)
+![Professions #1](https://user-images.githubusercontent.com/56774556/198503654-4bbaa481-5ab5-4dd8-a416-570d0e8f7b08.png)
+![Professions #2](https://user-images.githubusercontent.com/56774556/198503653-5f3a2bf0-402e-42f0-8049-5e06e1c7386b.png)
+![Golems #1](https://user-images.githubusercontent.com/56774556/198503651-e23bef7b-dbce-4af1-9828-c97ccb84b722.png)
+![Debug #1](https://user-images.githubusercontent.com/56774556/198503649-06e800f5-96e2-4f5b-bc1c-20fa31b1e06d.png)
