@@ -32,7 +32,7 @@ Liberty's Villagers is a fabric mod that improves the logic and allows the mayor
 * Optional - Golems don't attack players
 
 ### Debug
-* Villagerstats command which gives you a summary how how many Villagers are in your town and what their occupations are, how many are homeless, and how many open beds are available.
+* Villagerstats command which gives you a summary how how many Villagers are in your town and what their occupations are, how many are homeless, and how many open beds are available, in an easy to read book format.
 * Villagerinfo command which tells you a summary of a Villager standing before you - where there bed is, where their workstation is, where their meeting place is, and what they are holding in their inventory. If looking at a Point of Interest (such as a workplace, bed, or bell), it will tell you whether that POI is claimed by a Villager.
 * VillagerSetPOI command which lets you toggle whether a block (such as a bed, workplace, or bell) is a valid Point Of Interest or not, so you can disable decorative blocks from being considered a workplace, and reserve your own bed to sleep in at night.
 * Villager Info overlay - for single player and integrated servers, you can see the data from Villagerinfo update as you look around, useful for quick debugging during the Villager's meeting times.
@@ -46,4 +46,6 @@ Liberty's Villagers is a fabric mod that improves the logic and allows the mayor
 ![Golems #1](https://user-images.githubusercontent.com/56774556/198503651-e23bef7b-dbce-4af1-9828-c97ccb84b722.png)
 ![Debug #1](https://user-images.githubusercontent.com/56774556/198503649-06e800f5-96e2-4f5b-bc1c-20fa31b1e06d.png)
 ![Villager Info Overlay](https://user-images.githubusercontent.com/56774556/198504095-c56833cb-04b9-4b89-9ce0-307180dce9ea.png)
-![Villager Stats](https://user-images.githubusercontent.com/56774556/198504197-c6777c46-0ab1-4518-ab22-137ea50978ca.png)
+![Villager Stats 1](https://user-images.githubusercontent.com/56774556/201022028-c436d3d4-905c-47fc-ba5e-f69543e3eb71.png)
+![Villager Stats 2](https://user-images.githubusercontent.com/56774556/201022033-e4dd03c3-4125-43c2-bc93-54611daa17fc.png)
+![Villager Stats 3](https://user-images.githubusercontent.com/56774556/201022036-77711894-b7ec-482d-b8e4-6fd288fe32a8.png)
