@@ -50,10 +50,11 @@ Liberty's Villagers is a fabric mod that improves the logic and allows the mayor
 ![Debug #1](https://user-images.githubusercontent.com/56774556/204126125-f4f7ed8a-b3ad-424e-8fbb-e8a31ce7ea5b.png)
 ![Villager Info Overlay](https://user-images.githubusercontent.com/56774556/204127033-5e14ab13-b208-4aa1-80c5-67f05b3a8503.png)
 
-![Villager Stats 1](https://user-images.githubusercontent.com/56774556/204127110-ae7cd50e-c643-4b67-b427-13e05e38a67a.png)
-![Villager Stats 2](https://user-images.githubusercontent.com/56774556/204127111-64508eca-3aea-4b73-bcae-4b6b7df7b8e5.png)
-![Villager Stats 3](https://user-images.githubusercontent.com/56774556/204127120-d554df12-e05d-4a5f-addc-7835c0ef4386.png)
-![Villager Stats 4](https://user-images.githubusercontent.com/56774556/204127134-01998696-2cfe-43be-b397-ec9161af4905.png)
-![Villager Stats 5](https://user-images.githubusercontent.com/56774556/204127145-8b29a4e7-7731-4a4d-96b9-10681715d5ef.png)
-![Villager Stats 6](https://user-images.githubusercontent.com/56774556/204127151-95777fd9-f6a9-4ee5-a864-b2f973652ed7.png)
+![Villager Stats Title](https://user-images.githubusercontent.com/56774556/204127110-ae7cd50e-c643-4b67-b427-13e05e38a67a.png)
+![Villager Stats Jobs](https://user-images.githubusercontent.com/56774556/204127111-64508eca-3aea-4b73-bcae-4b6b7df7b8e5.png)
+![Villager Stats Workstations](https://user-images.githubusercontent.com/56774556/204127120-d554df12-e05d-4a5f-addc-7835c0ef4386.png)
+![Villager Stats - Homeless](https://user-images.githubusercontent.com/56774556/204127188-2c36a9cd-247b-44bc-830d-564376bb801a.png)
+![Villager Stats Beds](https://user-images.githubusercontent.com/56774556/204127134-01998696-2cfe-43be-b397-ec9161af4905.png)
+![Villager Stats Golems](https://user-images.githubusercontent.com/56774556/204127145-8b29a4e7-7731-4a4d-96b9-10681715d5ef.png)
+![Villager Stats Cats](https://user-images.githubusercontent.com/56774556/204127151-95777fd9-f6a9-4ee5-a864-b2f973652ed7.png)
 
