@@ -38,13 +38,17 @@ Liberty's Villagers is a fabric mod that improves the logic and allows the mayor
 * Villager Info overlay - for single player and integrated servers, you can see the data from Villagerinfo update as you look around, useful for quick debugging during the Villager's meeting times.
 
 ## Screenshots
-![Villagers General #1](https://user-images.githubusercontent.com/56774556/198503647-5926ddcb-6380-4df0-b01c-8d0d6e33c69f.png)
-![Villagers General #2](https://user-images.githubusercontent.com/56774556/198503643-b9a43345-1030-4cd0-bafd-3c4559b9f63c.png)
-![Villagers General #3](https://user-images.githubusercontent.com/56774556/198503639-55e24002-4a6f-47b1-97fb-ccd21842f3db.png)
-![Professions #1](https://user-images.githubusercontent.com/56774556/198503654-4bbaa481-5ab5-4dd8-a416-570d0e8f7b08.png)
-![Professions #2](https://user-images.githubusercontent.com/56774556/198503653-5f3a2bf0-402e-42f0-8049-5e06e1c7386b.png)
-![Golems #1](https://user-images.githubusercontent.com/56774556/198503651-e23bef7b-dbce-4af1-9828-c97ccb84b722.png)
-![Debug #1](https://user-images.githubusercontent.com/56774556/198503649-06e800f5-96e2-4f5b-bc1c-20fa31b1e06d.png)
+![Villagers General #1](https://user-images.githubusercontent.com/56774556/204126062-88d94ea3-b933-4671-82a3-e11aa09775a8.png)
+![Villagers General #2](https://user-images.githubusercontent.com/56774556/204126072-a67d7cfc-452e-41b5-b1e3-eace50e8664e.png)
+![Villagers General #3](https://user-images.githubusercontent.com/56774556/204126087-6df8ea10-460f-42e6-b437-2f22371fbf1c.png)
+![Villagers General #4](https://user-images.githubusercontent.com/56774556/204126098-47b53700-57e8-4a84-8ff8-b750e188e846.png)
+![Villagers Professions #1](https://user-images.githubusercontent.com/56774556/204126106-4dbd3999-48f5-400d-bb30-46eb1060980d.png)
+![Villagers Professions #2](https://user-images.githubusercontent.com/56774556/204126110-21d06d08-51fa-461a-8b20-46c63307e1da.png)
+![Golems #1](https://user-images.githubusercontent.com/56774556/204126114-533644b7-63d6-420b-97b9-290a0306e456.png)
+![Golems #2](https://user-images.githubusercontent.com/56774556/204126119-3a9939d6-1a84-4d54-aa48-5253fb8f1350.png)
+![Cats #1](https://user-images.githubusercontent.com/56774556/204126122-402e6e94-b971-4be2-bc67-e615ba97c84f.png)
+![Debug #1](https://user-images.githubusercontent.com/56774556/204126125-f4f7ed8a-b3ad-424e-8fbb-e8a31ce7ea5b.png)
+
 ![Villager Info Overlay](https://user-images.githubusercontent.com/56774556/198504095-c56833cb-04b9-4b89-9ce0-307180dce9ea.png)
 ![Villager Stats 1](https://user-images.githubusercontent.com/56774556/201022028-c436d3d4-905c-47fc-ba5e-f69543e3eb71.png)
 ![Villager Stats 2](https://user-images.githubusercontent.com/56774556/201022033-e4dd03c3-4125-43c2-bc93-54611daa17fc.png)
