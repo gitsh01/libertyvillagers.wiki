@@ -48,8 +48,12 @@ Liberty's Villagers is a fabric mod that improves the logic and allows the mayor
 ![Golems #2](https://user-images.githubusercontent.com/56774556/204126119-3a9939d6-1a84-4d54-aa48-5253fb8f1350.png)
 ![Cats #1](https://user-images.githubusercontent.com/56774556/204126122-402e6e94-b971-4be2-bc67-e615ba97c84f.png)
 ![Debug #1](https://user-images.githubusercontent.com/56774556/204126125-f4f7ed8a-b3ad-424e-8fbb-e8a31ce7ea5b.png)
+![Villager Info Overlay](https://user-images.githubusercontent.com/56774556/204127033-5e14ab13-b208-4aa1-80c5-67f05b3a8503.png)
 
-![Villager Info Overlay](https://user-images.githubusercontent.com/56774556/198504095-c56833cb-04b9-4b89-9ce0-307180dce9ea.png)
-![Villager Stats 1](https://user-images.githubusercontent.com/56774556/201022028-c436d3d4-905c-47fc-ba5e-f69543e3eb71.png)
-![Villager Stats 2](https://user-images.githubusercontent.com/56774556/201022033-e4dd03c3-4125-43c2-bc93-54611daa17fc.png)
-![Villager Stats 3](https://user-images.githubusercontent.com/56774556/201022036-77711894-b7ec-482d-b8e4-6fd288fe32a8.png)
+![Villager Stats 1](https://user-images.githubusercontent.com/56774556/204127110-ae7cd50e-c643-4b67-b427-13e05e38a67a.png)
+![Villager Stats 2](https://user-images.githubusercontent.com/56774556/204127111-64508eca-3aea-4b73-bcae-4b6b7df7b8e5.png)
+![Villager Stats 3](https://user-images.githubusercontent.com/56774556/204127120-d554df12-e05d-4a5f-addc-7835c0ef4386.png)
+![Villager Stats 4](https://user-images.githubusercontent.com/56774556/204127134-01998696-2cfe-43be-b397-ec9161af4905.png)
+![Villager Stats 5](https://user-images.githubusercontent.com/56774556/204127145-8b29a4e7-7731-4a4d-96b9-10681715d5ef.png)
+![Villager Stats 6](https://user-images.githubusercontent.com/56774556/204127151-95777fd9-f6a9-4ee5-a864-b2f973652ed7.png)
+
