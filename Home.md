@@ -14,12 +14,13 @@ provide a better experience for your villagers!
 * Adjust the range which villagers will find Points Of Interest (useful for vertical or large cities)
 * Adjust how long a villager will travel to Points of Interest
 * Adjust how close a villager needs to get to use a Point of Interest
+* Villagers only gather food items, or items needed by their profession (seeds for farmers, etc)
 * Optional - Heal Villagers when they wake up (like Bedrock)
-* Optional - Prioritize villagers avoiding cactus and water
+* Optional - Prioritize villagers avoiding cactus, water, rails, trapdoors, and powdered snow.
 * Optional - Pathfinding fix for villagers becoming "stuck" near walls/fences
 * Optional - Prevent villagers from climbing up ladders and vines (they don't know how to climb back down, poor dears)
 * Adjust the distance villagers will consider "safe" for jumping down from ledges
-* Optional - Villagers can consume melon slices and pumpkin pie for food
+* Optional - Villagers can consume melon slices, pumpkin pie, and cooked cod and salmon for food
 * Optional - Prevent villagers from breeding (for when you've got a bed that isn't pathable that is causing a population
   boom)
 * Optional - Require a free workstation when Villagers decide to have a baby
@@ -38,14 +39,24 @@ provide a better experience for your villagers!
 * Adjust how far farmers will look for crops in x/z and y planes.
 * Optional - Farmers prefer to plant the same type of crop they just harvested
 * Optional - Farmers can plant and harvest melons and/or pumpkins
+* Optional - Butchers can feed chickens, cows, pigs, rabbits, and sheep if they have the appropriate food
+* Optional - Fletchers can feed chickens if they have seeds.
+* Optional - Leatherworkers can feed cows if they have wheat.
+* Optional - Shepherds can feed sheep if they have wheat.
+* Adjust how far villagers will look for animals to feed.
+* Prevent the villager from feeding if there are too many specific animals in range.
+* Optional - Fisherman go fishing for raw cod/salmon, will cook them when restocking at their workstations.
+* Optional - Librarians will seek out nearby bookcases.
 
 ### Golems
 
-* Optional - Golems avoid cactus
-* Optional - Golems avoid water
+* Optional - Golems avoid cactus, waters, rails, trapdoors, and powdered snow.
 * Optional - Golems don't attack players
 * Optional - Prevent Villagers from summoning Golems (for when there's a Golem overpopulation problem)
 * Optional - Choose how many golems can spawn in a specified radius
+* Optional - Underwater Golems path back to shore when done attacking monsters.
+* Optional - Provide a maxmum range for Golems to path away from the nearest meeting point.
+* Optional - Prevent Golems from climbing up ladders/vines.
 
 ### Cats
 
@@ -53,6 +64,8 @@ provide a better experience for your villagers!
 * Optional - Cats don't despawn
 * Optional - Black cats can spawn at any time (not just during a full moon)
 * Optional - Every cat is a black cat (as ordered by my cat)
+* Optional - Provide a maxmum range for cats to path away from the nearest meeting point.
+* Optional - Prevent cats from climbing up ladders/vines.
 
 ### Debug
 
@@ -92,9 +105,8 @@ To edit the mod's options on the client, you will need to the "Mod Menu" mod.
 
 ## Credits
 
-Thanks to <a href="https://gitlab.com/supersaiyansubtlety/enchantment_lore">SuperSaiyanSubtlety's Enchantment Lore
-fabric mod</a>
-for writing code under the <a href="https://will-lucic.mit-license.org/">MIT license</a> for opening the book UI on the
+Thanks to [SuperSaiyanSubtlety's Enchantment Lore fabic mod](https://gitlab.com/supersaiyansubtlety/enchantment_lore)
+for writing code under the [MIT license](https://will-lucic.mit-license.org) for opening the book UI on the
 server.
 
 Thanks to kressety for the Simplified Chinese translations.
